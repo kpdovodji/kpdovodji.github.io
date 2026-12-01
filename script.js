@@ -556,7 +556,8 @@
       return '<div class="contact-row"><dt>' + esc(label) + "</dt><dd>" + html + "</dd></div>";
     };
     var online = '<p><a href="https://github.com/' + esc(P.github) + '" target="_blank" rel="noopener">github.com/' + esc(P.github) + "</a></p>" +
-      (P.researchgate ? '<p><a href="' + esc(P.researchgate) + '" target="_blank" rel="noopener">ResearchGate</a></p>' : "");
+      (P.researchgate ? '<p><a href="' + esc(P.researchgate) + '" target="_blank" rel="noopener">ResearchGate</a></p>' : "") +
+      (P.labPage ? '<p><a href="' + esc(P.labPage) + '" target="_blank" rel="noopener">' + esc(t({ en: "My page on the IMB website", fr: "Ma page sur le site de l'IMB" })) + "</a></p>" : "");
     var body = '<dl class="contact-list">' +
       row(t({ en: "Email", fr: "E-mail" }),
         '<p class="contact-email"><a href="mailto:' + esc(email()) + '">' + '<span class="nw">' + esc(emailShown().split("@")[0]) + '</span><wbr><span class="nw">@' + esc(P.emailDomain) + "</span></a></p>" +

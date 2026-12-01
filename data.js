@@ -38,6 +38,7 @@ window.SITE = {
     website: "kpdovodji.github.io",
     github: "kpdovodji",
     researchgate: "https://www.researchgate.net/profile/Pierre-Dovodji",
+    labPage: "https://math.ube.fr/equipe/dovodji-kuassi",
     photo: "myphoto.jpg",
     affiliation: {
       en: "Institut de Mathématiques de Bourgogne (IMB), Université Bourgogne Europe, Dijon",
